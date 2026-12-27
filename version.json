@@ -1,4 +1,5 @@
 {
-  "version": "1.0.1",
-  "notes": "إصلاحات وتحسينات في NyroxLib"
+  "version": "1.1",
+  "notes": "إصلاح Anti-Void وتحسين سرعة الطيران",
+  "script_url": "https://raw.githubusercontent.com/3mkjxxwx/nyrox-libb/main/main.lua"
 }
